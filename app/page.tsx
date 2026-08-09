@@ -203,8 +203,8 @@ export default function Home() {
       <footer>
         <div className="footer-inner">
           <div>
-            <strong>{language === "zh" ? "深圳路得青云信息科技有限公司" : "ShenZhen LuDeQingYun Infomation Technology Co., Ltd"}</strong>
-            <p>© 2026 {language === "zh" ? "深圳路得青云信息科技有限公司" : "ShenZhen LuDeQingYun Infomation Technology Co., Ltd"}</p>
+            <strong>{language === "zh" ? "深圳路得青云信息科技有限公司" : "ShenZhen LuDeQingYun Information Technology Co., Ltd"}</strong>
+            <p>© 2026 {language === "zh" ? "深圳路得青云信息科技有限公司" : "ShenZhen LuDeQingYun Information Technology Co., Ltd"}</p>
           </div>
           <a href={supportHref}>{supportEmail}</a>
         </div>
