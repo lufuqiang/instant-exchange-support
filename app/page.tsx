@@ -206,7 +206,10 @@ export default function Home() {
             <strong>{language === "zh" ? "深圳路得青云信息科技有限公司" : "ShenZhen LuDeQingYun Information Technology Co., Ltd"}</strong>
             <p>© 2026 {language === "zh" ? "深圳路得青云信息科技有限公司" : "ShenZhen LuDeQingYun Information Technology Co., Ltd"}</p>
           </div>
-          <a href={supportHref}>{supportEmail}</a>
+          <div className="footer-links">
+            <a href="/privacy">{language === "zh" ? "隐私政策" : "Privacy Policy"}</a>
+            <a href={supportHref}>{supportEmail}</a>
+          </div>
         </div>
       </footer>
     </main>
