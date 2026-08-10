@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { localeOrder, locales, resolveLocale } from "@/content/locales.js";
+import { localeOrder, locales } from "@/content/locales.js";
 
 type LocaleCode = keyof typeof locales;
 
@@ -9,16 +9,13 @@ const privacyEmail = "lu517300599@gmail.com";
 const privacyHref = "mailto:lu517300599@gmail.com?subject=InstRate%20Privacy";
 
 export default function PrivacyPage() {
-  const [locale, setLocaleState] = useState<LocaleCode>("zh-Hans");
+  const [locale, setLocaleState] = useState<LocaleCode>("en");
   const copy = locales[locale];
   const privacy = copy.privacy;
 
   useEffect(() => {
-    let preferred = resolveLocale(navigator.languages?.[0] || navigator.language) as LocaleCode;
-    try {
-      const saved = window.localStorage.getItem("instrate-site-language");
-      if (saved && saved in locales) preferred = saved as LocaleCode;
-    } catch {}
+    const requested = new URLSearchParams(window.location.search).get("lang");
+    const preferred = requested && requested in locales ? requested as LocaleCode : "en";
     setLocaleState(preferred);
   }, []);
 
@@ -30,13 +27,16 @@ export default function PrivacyPage() {
 
   function setLocale(next: LocaleCode) {
     setLocaleState(next);
-    try { window.localStorage.setItem("instrate-site-language", next); } catch {}
+    const url = new URL(window.location.href);
+    if (next === "en") url.searchParams.delete("lang");
+    else url.searchParams.set("lang", next);
+    window.history.replaceState({}, "", url);
   }
 
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="/" aria-label={`${copy.appName} ${copy.nav.support}`}>
+        <a className="brand" href={`/${locale === "en" ? "" : `?lang=${encodeURIComponent(locale)}`}`} aria-label={`${copy.appName} ${copy.nav.support}`}>
           <img src="/app-icon.png" alt="" width="48" height="48" />
           <span>
             <strong>{copy.appName}</strong>
@@ -95,7 +95,7 @@ export default function PrivacyPage() {
             <p>© 2026 {copy.company}</p>
           </div>
           <div className="footer-links">
-            <a href="/">{copy.nav.support}</a>
+            <a href={`/${locale === "en" ? "" : `?lang=${encodeURIComponent(locale)}`}`}>{copy.nav.support}</a>
             <a href={privacyHref}>{privacyEmail}</a>
           </div>
         </div>
