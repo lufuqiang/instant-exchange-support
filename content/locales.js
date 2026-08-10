@@ -62,7 +62,7 @@ const en = {
   label: "English",
   htmlLang: "en-GB",
   dir: "ltr",
-  appName: "InstRate: Currency Converter",
+  appName: "InstRate:Currency Converter",
   company: companyEnglish,
   support: {
     pageName: "Support",
@@ -89,13 +89,13 @@ const en = {
     pageName: "Privacy Policy",
     eyebrow: "InstRate · Privacy",
     title: "Privacy Policy",
-    summary: "We respect your privacy. This policy explains how InstRate: Currency Converter handles information when providing conversion, Price Scanner, Auto Recognition and related features.",
+    summary: "We respect your privacy. This policy explains how InstRate:Currency Converter handles information when providing conversion, Price Scanner, Auto Recognition and related features.",
     effective: "Effective date: 10 August 2026",
     contents: "Contents",
     coreTitle: "Our core commitment",
     coreText: "InstRate requires no account, contains no third-party advertising and does not track you across apps. Camera images, selected photos, on-screen text and conversion inputs are processed on your device and are not uploaded to us.",
     sections: [
-      { title: "1. Scope and operator", paragraphs: ["This policy applies to the InstRate: Currency Converter iOS app and its support pages, operated by ShenZhen LuDeQingYun Information Technology Co., Ltd. It does not apply to third-party services opened through external links."] },
+      { title: "1. Scope and operator", paragraphs: ["This policy applies to the InstRate:Currency Converter iOS app and its support pages, operated by ShenZhen LuDeQingYun Information Technology Co., Ltd. It does not apply to third-party services opened through external links."] },
       { title: "2. How we handle information", paragraphs: ["Selected currencies, conversion amounts, display settings, language preferences and cached rates are stored locally for conversion, offline use and widget functionality.", "When updating online, the app sends only required currency codes, currency pairs and chart ranges to the rate service. Standard network information such as IP address, request time and technical status may be processed briefly for delivery, security and troubleshooting; it is not used for advertising or cross-app tracking.", "If you email support, we receive your address, message and any device details or screenshots you choose to provide, solely to reply and investigate the issue."] },
       { title: "3. Device permissions and local processing", bullets: ["Camera: used only by Price Scanner; images and results are processed on-device.", "Photos: only images you select through Apple’s system picker are processed. The app cannot browse your full library and does not upload images.", "Location: used only after you enable local-currency suggestions. Apple system services determine a country or region; we do not receive or retain precise location.", "Shortcuts and on-screen text: text you deliberately pass is parsed and converted on-device using cached rates."] },
       { title: "4. Purchases, sharing and third parties", paragraphs: ["Lifetime purchases and restoration are processed by Apple. StoreKit provides only product and entitlement status; we do not receive complete card details or your Apple Account password.", "We do not sell personal information, use third-party advertising or analytics SDKs, or track you across apps or websites. Apple and network infrastructure process limited information only where required to provide their features and under their own privacy terms."] },
@@ -133,7 +133,7 @@ const zhHant = {
 };
 
 const ja = {
-  label: "日本語", htmlLang: "ja", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "日本語", htmlLang: "ja", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "サポート", eyebrow: "InstRate · 公式サポート", title: "お困りですか？\nサポートします。", intro: "よくある質問をご確認いただくか、直接お問い合わせください。通常2営業日以内に返信します。", emailAction: "サポートにメール", faqAction: "よくある質問を見る", emailLabel: "サポートメール", contactNote: "端末モデル、OSバージョン、問題のスクリーンショットを記載してください。", faqEyebrow: "よくある質問", faqTitle: "すぐに答えを見つける",
     faqs: [["為替レートはどのように更新されますか？", "オンライン時に最新レートを取得し、オフライン時は端末に最後に保存されたデータを使用します。レートは参考値です。"], ["価格スキャンで認識できません", "カメラへのアクセスを許可し、明るい場所で端末を安定させ、価格全体を枠内に収めてください。"], ["自動認識の使い方は？", "基準通貨と換算先通貨を設定し、案内に従ってiOSショートカットを追加してください。画面上の金額を認識して換算します。"], ["永久版を復元するには？", "購入時と同じApple Accountでサインインし、「Proを解除」で「購入を復元」をタップしてください。再課金されません。"]],
@@ -155,7 +155,7 @@ const ja = {
 };
 
 const ko = {
-  label: "한국어", htmlLang: "ko", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "한국어", htmlLang: "ko", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "기술 지원", eyebrow: "InstRate · 공식 지원", title: "도움이 필요하신가요?\n저희가 도와드릴게요.", intro: "자주 묻는 질문에서 해결 방법을 찾거나 직접 문의하세요. 보통 영업일 기준 2일 이내에 답변드립니다.", emailAction: "지원팀에 이메일", faqAction: "자주 묻는 질문", emailLabel: "지원 이메일", contactNote: "기기 모델, 시스템 버전 및 문제 화면을 함께 보내 주세요.", faqEyebrow: "자주 묻는 질문", faqTitle: "빠르게 답변 찾기",
     faqs: [["환율은 어떻게 업데이트되나요?", "온라인에서는 최신 환율을 가져오고 오프라인에서는 기기에 마지막으로 저장된 데이터를 사용합니다. 실제 거래 환율은 은행이나 결제 서비스 기준입니다."], ["가격 스캐너가 인식하지 못해요", "카메라 접근을 허용하고 밝은 곳에서 기기를 안정적으로 든 뒤 가격 전체가 프레임 안에 오도록 하세요."], ["자동 인식은 어떻게 사용하나요?", "기준 통화와 대상 통화를 선택한 후 안내에 따라 iOS 단축어를 추가하세요. 화면의 금액을 인식해 환산 결과를 반환합니다."], ["평생 이용권을 복원하려면?", "구매에 사용한 Apple Account로 로그인한 후 Pro 잠금 해제 화면에서 구매 복원을 누르세요. 다시 결제되지 않습니다."]],
@@ -177,7 +177,7 @@ const ko = {
 };
 
 const de = {
-  label: "Deutsch", htmlLang: "de", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Deutsch", htmlLang: "de", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Support", eyebrow: "InstRate · Offizieller Support", title: "Brauchen Sie Hilfe?\nWir sind für Sie da.", intro: "Finden Sie Antworten auf häufige Fragen oder kontaktieren Sie uns direkt. Wir antworten gewöhnlich innerhalb von zwei Werktagen.", emailAction: "Support kontaktieren", faqAction: "FAQs ansehen", emailLabel: "Support-E-Mail", contactNote: "Bitte nennen Sie Gerätemodell und Systemversion und fügen Sie möglichst Screenshots bei.", faqEyebrow: "Häufige Fragen", faqTitle: "Schnell eine Antwort finden",
     faqs: [["Wie werden Wechselkurse aktualisiert?", "Online lädt die App aktuelle Kurse; offline nutzt sie die zuletzt auf dem Gerät gespeicherten Daten. Tatsächliche Transaktionskurse bestimmt Ihre Bank oder Ihr Zahlungsanbieter."], ["Der Preis-Scanner erkennt nichts", "Erlauben Sie den Kamerazugriff, sorgen Sie für gutes Licht, halten Sie das Gerät ruhig und zeigen Sie den vollständigen Preis im Rahmen."], ["Wie nutze ich die automatische Erkennung?", "Wählen Sie Basis- und Zielwährung und fügen Sie den iOS-Kurzbefehl hinzu. Er erkennt Beträge auf dem Bildschirm und gibt Umrechnungen zurück."], ["Wie stelle ich den Dauerzugang wieder her?", "Melden Sie sich mit dem Apple Account des Kaufs an und tippen Sie unter Pro freischalten auf Käufe wiederherstellen. Es erfolgt keine erneute Belastung."]],
@@ -199,7 +199,7 @@ const de = {
 };
 
 const fr = {
-  label: "Français", htmlLang: "fr", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Français", htmlLang: "fr", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Assistance", eyebrow: "InstRate · Assistance officielle", title: "Besoin d’aide ?\nNous sommes là.", intro: "Consultez les réponses aux questions fréquentes ou contactez-nous directement. Nous répondons généralement sous deux jours ouvrés.", emailAction: "Envoyer un e-mail", faqAction: "Voir les questions", emailLabel: "E-mail d’assistance", contactNote: "Indiquez le modèle de l’appareil, la version du système et joignez des captures si possible.", faqEyebrow: "Questions fréquentes", faqTitle: "Trouver rapidement une réponse",
     faqs: [["Comment les taux sont-ils actualisés ?", "En ligne, l’app récupère les taux actuels ; hors ligne, elle utilise les dernières données enregistrées. Les taux réels sont fixés par votre banque ou prestataire de paiement."], ["Le scanner de prix ne reconnaît rien", "Autorisez l’accès à la caméra, utilisez un bon éclairage, tenez l’appareil stable et placez le prix entier dans le cadre."], ["Comment utiliser la reconnaissance automatique ?", "Choisissez les devises de base et cible, puis ajoutez le raccourci iOS indiqué. Il reconnaît les montants à l’écran et renvoie les conversions."], ["Comment restaurer l’achat à vie ?", "Connectez-vous avec le compte Apple utilisé lors de l’achat, ouvrez Débloquer Pro puis touchez Restaurer les achats. Aucun nouveau débit ne sera effectué."]],
@@ -221,7 +221,7 @@ const fr = {
 };
 
 const es = {
-  label: "Español", htmlLang: "es", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Español", htmlLang: "es", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Soporte", eyebrow: "InstRate · Soporte oficial", title: "¿Necesitas ayuda?\nEstamos aquí.", intro: "Consulta respuestas a preguntas frecuentes o contáctanos directamente. Solemos responder en dos días laborables.", emailAction: "Enviar correo", faqAction: "Ver preguntas", emailLabel: "Correo de soporte", contactNote: "Incluye el modelo del dispositivo, la versión del sistema y capturas del problema.", faqEyebrow: "Preguntas frecuentes", faqTitle: "Encuentra una respuesta rápida",
     faqs: [["¿Cómo se actualizan los tipos de cambio?", "Con conexión, la app obtiene los tipos actuales; sin conexión, usa los últimos datos guardados. El tipo real lo determina tu banco o proveedor de pago."], ["El escáner de precios no reconoce el importe", "Permite el acceso a la cámara, usa buena iluminación, mantén el dispositivo estable y coloca el precio completo dentro del marco."], ["¿Cómo uso el reconocimiento automático?", "Elige las monedas base y de destino y añade el Atajo de iOS indicado. Reconocerá importes en pantalla y devolverá las conversiones."], ["¿Cómo restauro la compra de por vida?", "Inicia sesión con la cuenta de Apple usada al comprar, abre Desbloquear Pro y toca Restaurar compras. No se te cobrará de nuevo."]],
@@ -243,7 +243,7 @@ const es = {
 };
 
 const it = {
-  label: "Italiano", htmlLang: "it", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Italiano", htmlLang: "it", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Assistenza", eyebrow: "InstRate · Assistenza ufficiale", title: "Serve aiuto?\nSiamo qui.", intro: "Trova risposte alle domande frequenti o contattaci direttamente. Di solito rispondiamo entro due giorni lavorativi.", emailAction: "Invia un’e-mail", faqAction: "Consulta le FAQ", emailLabel: "E-mail assistenza", contactNote: "Indica modello del dispositivo, versione del sistema e allega schermate del problema.", faqEyebrow: "Domande frequenti", faqTitle: "Trova subito una risposta",
     faqs: [["Come vengono aggiornati i tassi?", "Online l’app scarica i tassi correnti; offline usa gli ultimi dati salvati. I tassi effettivi sono stabiliti dalla banca o dal fornitore di pagamento."], ["Lo scanner prezzi non riconosce l’importo", "Consenti l’accesso alla fotocamera, usa una buona illuminazione, tieni fermo il dispositivo e inquadra l’intero prezzo."], ["Come uso il riconoscimento automatico?", "Scegli valuta di base e destinazione, poi aggiungi il Comando Rapido iOS indicato. Riconoscerà gli importi sullo schermo e mostrerà le conversioni."], ["Come ripristino l’acquisto a vita?", "Accedi con l’Apple Account usato per l’acquisto, apri Sblocca Pro e tocca Ripristina acquisti. Non verrà effettuato un nuovo addebito."]],
@@ -265,7 +265,7 @@ const it = {
 };
 
 const pt = {
-  label: "Português", htmlLang: "pt", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Português", htmlLang: "pt", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Suporte", eyebrow: "InstRate · Suporte oficial", title: "Precisa de ajuda?\nEstamos aqui.", intro: "Encontre respostas para perguntas frequentes ou fale connosco. Normalmente respondemos em até dois dias úteis.", emailAction: "Enviar e-mail", faqAction: "Ver perguntas", emailLabel: "E-mail de suporte", contactNote: "Inclua o modelo do dispositivo, a versão do sistema e capturas do problema.", faqEyebrow: "Perguntas frequentes", faqTitle: "Encontre uma resposta rápida",
     faqs: [["Como são atualizadas as taxas?", "Online, a app obtém as taxas atuais; offline, usa os últimos dados guardados. As taxas reais são definidas pelo banco ou serviço de pagamento."], ["O leitor de preços não reconhece o valor", "Autorize a câmara, use boa iluminação, mantenha o dispositivo estável e enquadre o preço completo."], ["Como uso o reconhecimento automático?", "Escolha as moedas base e de destino e adicione o Atalho do iOS indicado. Ele reconhece valores no ecrã e devolve conversões."], ["Como restauro a compra vitalícia?", "Inicie sessão com a Conta Apple usada na compra, abra Desbloquear Pro e toque em Restaurar compras. Não haverá nova cobrança."]],
@@ -287,7 +287,7 @@ const pt = {
 };
 
 const ru = {
-  label: "Русский", htmlLang: "ru", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Русский", htmlLang: "ru", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Поддержка", eyebrow: "InstRate · Официальная поддержка", title: "Нужна помощь?\nМы рядом.", intro: "Найдите ответ в частых вопросах или свяжитесь с нами. Обычно мы отвечаем в течение двух рабочих дней.", emailAction: "Написать в поддержку", faqAction: "Частые вопросы", emailLabel: "Почта поддержки", contactNote: "Укажите модель устройства, версию системы и приложите снимки проблемы.", faqEyebrow: "Частые вопросы", faqTitle: "Быстрый ответ",
     faqs: [["Как обновляются курсы?", "При подключении приложение получает актуальные курсы, а без сети использует последние сохранённые данные. Фактический курс определяет банк или платёжный сервис."], ["Сканер цен не распознаёт сумму", "Разрешите доступ к камере, обеспечьте хорошее освещение, держите устройство неподвижно и поместите всю цену в рамку."], ["Как пользоваться автораспознаванием?", "Выберите базовую и целевую валюты и добавьте указанную Команду iOS. Она распознает суммы на экране и вернёт результат конвертации."], ["Как восстановить бессрочную покупку?", "Войдите с Apple Account, использованной для покупки, откройте Разблокировать Pro и нажмите Восстановить покупки. Повторного списания не будет."]],
@@ -309,7 +309,7 @@ const ru = {
 };
 
 const ar = {
-  label: "العربية", htmlLang: "ar", dir: "rtl", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "العربية", htmlLang: "ar", dir: "rtl", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "الدعم الفني", eyebrow: "InstRate · الدعم الرسمي", title: "هل تحتاج إلى مساعدة؟\nنحن هنا.", intro: "اعثر على إجابات للأسئلة الشائعة أو تواصل معنا مباشرة. نرد عادةً خلال يومي عمل.", emailAction: "مراسلة الدعم", faqAction: "عرض الأسئلة الشائعة", emailLabel: "بريد الدعم", contactNote: "يرجى ذكر طراز الجهاز وإصدار النظام وإرفاق لقطات للمشكلة.", faqEyebrow: "الأسئلة الشائعة", faqTitle: "اعثر على إجابة سريعة",
     faqs: [["كيف يتم تحديث أسعار الصرف؟", "عند الاتصال يجلب التطبيق الأسعار الحالية، وفي وضع عدم الاتصال يستخدم آخر بيانات محفوظة. يحدد البنك أو مزود الدفع سعر المعاملة الفعلي."], ["ماسح الأسعار لا يتعرّف على السعر", "اسمح بالوصول إلى الكاميرا، واستخدم إضاءة جيدة، وثبّت الجهاز وضع السعر كاملًا داخل الإطار."], ["كيف أستخدم التعرّف التلقائي؟", "اختر العملة الأساسية والمستهدفة ثم أضف اختصار iOS الموضح. سيتعرّف على المبالغ على الشاشة ويعرض التحويلات."], ["كيف أستعيد الشراء الدائم؟", "سجّل الدخول بحساب Apple المستخدم للشراء، وافتح إلغاء قفل Pro ثم اضغط استعادة المشتريات. لن يتم تحصيل رسوم مرة أخرى."]],
@@ -331,7 +331,7 @@ const ar = {
 };
 
 const th = {
-  label: "ไทย", htmlLang: "th", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "ไทย", htmlLang: "th", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "ฝ่ายสนับสนุน", eyebrow: "InstRate · ฝ่ายสนับสนุนอย่างเป็นทางการ", title: "ต้องการความช่วยเหลือ?\nเราพร้อมช่วยคุณ", intro: "ดูคำตอบสำหรับคำถามที่พบบ่อยหรือติดต่อเราโดยตรง โดยปกติเราตอบภายในสองวันทำการ", emailAction: "อีเมลหาฝ่ายสนับสนุน", faqAction: "ดูคำถามที่พบบ่อย", emailLabel: "อีเมลฝ่ายสนับสนุน", contactNote: "โปรดระบุรุ่นอุปกรณ์ เวอร์ชันระบบ และแนบภาพหน้าจอของปัญหา", faqEyebrow: "คำถามที่พบบ่อย", faqTitle: "ค้นหาคำตอบอย่างรวดเร็ว",
     faqs: [["อัตราแลกเปลี่ยนอัปเดตอย่างไร?", "เมื่อออนไลน์ แอปจะดึงอัตราปัจจุบัน และเมื่อออฟไลน์จะใช้ข้อมูลล่าสุดที่บันทึกไว้ อัตราจริงกำหนดโดยธนาคารหรือผู้ให้บริการชำระเงิน"], ["เครื่องสแกนราคาอ่านราคาไม่ได้", "อนุญาตการเข้าถึงกล้อง ใช้แสงที่เพียงพอ ถืออุปกรณ์ให้นิ่ง และให้ราคาอยู่ในกรอบครบถ้วน"], ["ใช้การรู้จำอัตโนมัติอย่างไร?", "เลือกสกุลเงินต้นทางและปลายทาง แล้วเพิ่มคำสั่งลัด iOS ตามคำแนะนำ ระบบจะอ่านจำนวนเงินบนหน้าจอและแสดงผลแปลง"], ["กู้คืนการซื้อแบบถาวรอย่างไร?", "ลงชื่อเข้าใช้ด้วยบัญชี Apple ที่ใช้ซื้อ เปิดปลดล็อก Pro แล้วแตะกู้คืนการซื้อ จะไม่มีการเรียกเก็บซ้ำ"]],
@@ -353,7 +353,7 @@ const th = {
 };
 
 const id = {
-  label: "Bahasa Indonesia", htmlLang: "id", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "Bahasa Indonesia", htmlLang: "id", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "Dukungan", eyebrow: "InstRate · Dukungan resmi", title: "Perlu bantuan?\nKami siap membantu.", intro: "Temukan jawaban atas pertanyaan umum atau hubungi kami langsung. Biasanya kami membalas dalam dua hari kerja.", emailAction: "Kirim email dukungan", faqAction: "Lihat tanya jawab", emailLabel: "Email dukungan", contactNote: "Sertakan model perangkat, versi sistem, dan tangkapan layar masalah.", faqEyebrow: "Pertanyaan umum", faqTitle: "Temukan jawaban dengan cepat",
     faqs: [["Bagaimana kurs diperbarui?", "Saat online, aplikasi mengambil kurs terkini; saat offline, aplikasi memakai data terakhir yang tersimpan. Kurs transaksi sebenarnya ditentukan bank atau penyedia pembayaran."], ["Pemindai Harga tidak mengenali angka", "Izinkan akses kamera, gunakan pencahayaan baik, pegang perangkat dengan stabil, dan tempatkan seluruh harga di dalam bingkai."], ["Bagaimana memakai Pengenalan Otomatis?", "Pilih mata uang dasar dan target, lalu tambahkan Pintasan iOS sesuai petunjuk. Pintasan akan mengenali angka di layar dan memberikan hasil konversi."], ["Bagaimana memulihkan pembelian seumur hidup?", "Masuk dengan Akun Apple yang digunakan saat membeli, buka Buka Pro lalu ketuk Pulihkan Pembelian. Anda tidak akan dikenai biaya lagi."]],
@@ -375,7 +375,7 @@ const id = {
 };
 
 const hi = {
-  label: "हिन्दी", htmlLang: "hi", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "हिन्दी", htmlLang: "hi", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "सहायता", eyebrow: "InstRate · आधिकारिक सहायता", title: "मदद चाहिए?\nहम यहाँ हैं।", intro: "सामान्य प्रश्नों के उत्तर देखें या सीधे हमसे संपर्क करें। हम आम तौर पर दो कार्यदिवसों में उत्तर देते हैं।", emailAction: "सहायता को ईमेल करें", faqAction: "सामान्य प्रश्न देखें", emailLabel: "सहायता ईमेल", contactNote: "कृपया डिवाइस मॉडल, सिस्टम संस्करण और समस्या के स्क्रीनशॉट शामिल करें।", faqEyebrow: "सामान्य प्रश्न", faqTitle: "जल्दी उत्तर पाएँ",
     faqs: [["विनिमय दरें कैसे अपडेट होती हैं?", "ऑनलाइन होने पर ऐप नई दरें लाता है और ऑफलाइन होने पर अंतिम सहेजा डेटा उपयोग करता है। वास्तविक लेन-देन दर बैंक या भुगतान प्रदाता तय करता है।"], ["प्राइस स्कैनर कीमत नहीं पहचान रहा", "कैमरा अनुमति दें, पर्याप्त रोशनी रखें, डिवाइस स्थिर रखें और पूरी कीमत को फ़्रेम में रखें।"], ["ऑटो रिकग्निशन कैसे उपयोग करें?", "मूल और लक्ष्य मुद्रा चुनें, फिर बताए गए iOS शॉर्टकट को जोड़ें। यह स्क्रीन पर राशि पहचानकर रूपांतरण दिखाएगा।"], ["लाइफ़टाइम खरीद कैसे बहाल करें?", "खरीद वाले Apple Account से साइन इन करें, Unlock Pro खोलें और Restore Purchases दबाएँ। दोबारा शुल्क नहीं लगेगा।"]],
@@ -397,7 +397,7 @@ const hi = {
 };
 
 const bn = {
-  label: "বাংলা", htmlLang: "bn", dir: "ltr", appName: "InstRate: Currency Converter", company: companyEnglish,
+  label: "বাংলা", htmlLang: "bn", dir: "ltr", appName: "InstRate:Currency Converter", company: companyEnglish,
   support: {
     pageName: "সহায়তা", eyebrow: "InstRate · অফিসিয়াল সহায়তা", title: "সহায়তা দরকার?\nআমরা আছি।", intro: "সাধারণ প্রশ্নের উত্তর দেখুন বা সরাসরি যোগাযোগ করুন। সাধারণত দুই কর্মদিবসের মধ্যে উত্তর দিই।", emailAction: "সহায়তায় ইমেইল", faqAction: "সাধারণ প্রশ্ন দেখুন", emailLabel: "সহায়তা ইমেইল", contactNote: "ডিভাইস মডেল, সিস্টেম সংস্করণ এবং সমস্যার স্ক্রিনশট দিন।", faqEyebrow: "সাধারণ প্রশ্ন", faqTitle: "দ্রুত উত্তর খুঁজুন",
     faqs: [["বিনিময় হার কীভাবে আপডেট হয়?", "অনলাইনে অ্যাপ বর্তমান হার আনে, অফলাইনে সর্বশেষ সংরক্ষিত তথ্য ব্যবহার করে। প্রকৃত লেনদেন হার ব্যাংক বা পেমেন্ট প্রদানকারী নির্ধারণ করে।"], ["প্রাইস স্ক্যানার দাম চিনতে পারছে না", "ক্যামেরা অনুমতি দিন, ভালো আলো ব্যবহার করুন, ডিভাইস স্থির রাখুন এবং পুরো দাম ফ্রেমে রাখুন।"], ["অটো রিকগনিশন কীভাবে ব্যবহার করব?", "বেস ও লক্ষ্য মুদ্রা বেছে নির্দেশিত iOS শর্টকাট যোগ করুন। এটি স্ক্রিনের পরিমাণ চিনে রূপান্তর দেখাবে।"], ["আজীবন কেনাকাটা কীভাবে পুনরুদ্ধার করব?", "কেনার সময় ব্যবহৃত Apple Account দিয়ে সাইন ইন করুন, Unlock Pro খুলে Restore Purchases চাপুন। আবার চার্জ হবে না।"]],
