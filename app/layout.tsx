@@ -10,22 +10,22 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase,
-    title: "即刻汇率技术支持 | Instant Exchange Support",
+    title: "即刻汇率技术支持 | InstRate: Currency Converter Support",
     description:
-      "即刻汇率官方技术支持：查看常见问题或联系支持团队。Official support for Instant Exchange.",
+      "即刻汇率官方技术支持。Official support for InstRate: Currency Converter, available in 16 languages.",
     icons: {
       icon: "/app-icon.png",
       apple: "/app-icon.png",
     },
     openGraph: {
-      title: "即刻汇率 · Instant Exchange Support",
+      title: "即刻汇率 · InstRate: Currency Converter",
       description: "官方技术支持、常见问题与联系方式。",
       type: "website",
-      images: [{ url: "/og.png", width: 1733, height: 909, alt: "即刻汇率 · Instant Exchange Support" }],
+      images: [{ url: "/og.png", width: 1733, height: 908, alt: "即刻汇率 · InstRate: Currency Converter" }],
     },
     twitter: {
       card: "summary_large_image",
-      title: "即刻汇率 · Instant Exchange Support",
+      title: "即刻汇率 · InstRate: Currency Converter",
       description: "官方技术支持、常见问题与联系方式。",
       images: ["/og.png"],
     },
