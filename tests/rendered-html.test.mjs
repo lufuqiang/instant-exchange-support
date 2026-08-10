@@ -29,11 +29,11 @@ test("renders the InstRate support page", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /即刻汇率技术支持/);
+  assert.match(html, /Need a hand/);
   assert.match(html, /InstRate:Currency Converter/);
   assert.match(html, /lu517300599@gmail\.com/);
-  assert.match(html, /深圳路得青云信息科技有限公司/);
-  assert.match(html, /常见问题/);
+  assert.match(html, /ShenZhen LuDeQingYun Information Technology Co\., Ltd/);
+  assert.match(html, /Frequently asked questions/);
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|react-loading-skeleton/);
 });
 
@@ -43,12 +43,12 @@ test("renders the InstRate privacy policy", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /隐私政策/);
+  assert.match(html, /Privacy Policy/);
   assert.match(html, /Privacy Policy/);
   assert.match(html, /InstRate:Currency Converter/);
-  assert.match(html, /相机画面、所选照片、屏幕文字和换算输入/);
+  assert.match(html, /Camera images, selected photos, on-screen text and conversion inputs/);
   assert.match(html, /lu517300599@gmail\.com/);
-  assert.match(html, /深圳路得青云信息科技有限公司/);
+  assert.match(html, /ShenZhen LuDeQingYun Information Technology Co\., Ltd/);
 });
 
 test("includes every language currently supported by the app", () => {

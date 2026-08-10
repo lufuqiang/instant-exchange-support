@@ -1,4 +1,4 @@
-import { localeOrder, locales, resolveLocale } from "./locales.js";
+import { localeOrder, locales } from "./locales.js";
 
 const supportEmail = "lu517300599@gmail.com";
 const supportHref = "mailto:lu517300599@gmail.com?subject=InstRate%20Support";
@@ -16,15 +16,16 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-function savedLocale() {
-  try {
-    const saved = window.localStorage.getItem("instrate-site-language");
-    if (saved && saved in locales) return saved;
-  } catch {}
-  return resolveLocale(navigator.languages?.[0] || navigator.language);
+function urlLocale() {
+  const requested = new URLSearchParams(window.location.search).get("lang");
+  return requested && requested in locales ? requested : "en";
 }
 
-let activeLocale = savedLocale();
+let activeLocale = urlLocale();
+
+function localeQuery() {
+  return activeLocale === "en" ? "" : `?lang=${encodeURIComponent(activeLocale)}`;
+}
 
 function languageControl() {
   const options = localeOrder.map((code) => `<option value="${code}"${code === activeLocale ? " selected" : ""}>${escapeHtml(locales[code].label)}</option>`).join("");
@@ -68,7 +69,7 @@ function renderSupport(copy) {
       <section class="faq-section" id="faq" aria-labelledby="faq-title"><div class="section-heading"><div><p class="eyebrow">${escapeHtml(support.faqEyebrow)}</p><h2 id="faq-title">${escapeHtml(support.faqTitle)}</h2></div></div><div class="faq-grid">${faqs}</div></section>
       <section class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">${escapeHtml(support.contactEyebrow)}</p><h2 id="contact-title">${escapeHtml(support.contactTitle)}</h2><p>${escapeHtml(support.contactText)}</p></div><a class="mail-address" href="${supportHref}">${supportEmail} <span aria-hidden="true">↗</span></a></section>
     </div>
-    ${footer(copy, "privacy/", copy.nav.privacy, supportHref)}`;
+    ${footer(copy, `privacy/${localeQuery()}`, copy.nav.privacy, supportHref)}`;
 }
 
 function renderPrivacy(copy) {
@@ -81,12 +82,12 @@ function renderPrivacy(copy) {
     return `<section class="policy-section" id="section-${index + 1}"><h2>${escapeHtml(section.title)}</h2>${paragraphs}${bullets}${contact}</section>`;
   }).join("");
 
-  siteRoot.innerHTML = `${header(copy, privacy.pageName, "../")}
+  siteRoot.innerHTML = `${header(copy, privacy.pageName, `../${localeQuery()}`)}
     <div class="policy-shell">
       <section class="policy-hero"><p class="eyebrow">${escapeHtml(privacy.eyebrow)}</p><h1>${escapeHtml(privacy.title)}</h1><p class="policy-summary">${escapeHtml(privacy.summary)}</p><p class="policy-date">${escapeHtml(privacy.effective)}</p></section>
       <div class="policy-layout"><nav class="policy-toc" aria-label="${escapeHtml(privacy.contents)}"><p>${escapeHtml(privacy.contents)}</p>${toc}</nav><article class="policy-content"><div class="policy-highlight"><strong>${escapeHtml(privacy.coreTitle)}</strong><p>${escapeHtml(privacy.coreText)}</p></div>${sections}</article></div>
     </div>
-    ${footer(copy, "../", copy.nav.support, privacyHref)}`;
+    ${footer(copy, `../${localeQuery()}`, copy.nav.support, privacyHref)}`;
 }
 
 function render() {
@@ -97,7 +98,10 @@ function render() {
   if (page === "privacy") renderPrivacy(copy); else renderSupport(copy);
   document.querySelector("#language-select")?.addEventListener("change", (event) => {
     activeLocale = event.target.value;
-    try { window.localStorage.setItem("instrate-site-language", activeLocale); } catch {}
+    const url = new URL(window.location.href);
+    if (activeLocale === "en") url.searchParams.delete("lang");
+    else url.searchParams.set("lang", activeLocale);
+    window.history.replaceState({}, "", url);
     render();
   });
 }

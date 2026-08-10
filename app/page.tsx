@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { localeOrder, locales, resolveLocale } from "@/content/locales.js";
+import { localeOrder, locales } from "@/content/locales.js";
 
 type LocaleCode = keyof typeof locales;
 
@@ -9,20 +9,20 @@ const supportEmail = "lu517300599@gmail.com";
 const supportHref = "mailto:lu517300599@gmail.com?subject=InstRate%20Support";
 
 function useSiteLocale() {
-  const [locale, setLocaleState] = useState<LocaleCode>("zh-Hans");
+  const [locale, setLocaleState] = useState<LocaleCode>("en");
 
   useEffect(() => {
-    let preferred = resolveLocale(navigator.languages?.[0] || navigator.language) as LocaleCode;
-    try {
-      const saved = window.localStorage.getItem("instrate-site-language");
-      if (saved && saved in locales) preferred = saved as LocaleCode;
-    } catch {}
+    const requested = new URLSearchParams(window.location.search).get("lang");
+    const preferred = requested && requested in locales ? requested as LocaleCode : "en";
     setLocaleState(preferred);
   }, []);
 
   function setLocale(next: LocaleCode) {
     setLocaleState(next);
-    try { window.localStorage.setItem("instrate-site-language", next); } catch {}
+    const url = new URL(window.location.href);
+    if (next === "en") url.searchParams.delete("lang");
+    else url.searchParams.set("lang", next);
+    window.history.replaceState({}, "", url);
   }
 
   return [locale, setLocale] as const;
@@ -113,7 +113,7 @@ export default function Home() {
             <p>© 2026 {copy.company}</p>
           </div>
           <div className="footer-links">
-            <a href="/privacy">{copy.nav.privacy}</a>
+            <a href={`/privacy${locale === "en" ? "" : `?lang=${encodeURIComponent(locale)}`}`}>{copy.nav.privacy}</a>
             <a href={supportHref}>{supportEmail}</a>
           </div>
         </div>
